@@ -29,7 +29,7 @@ public class Ilkproje {
            System.out.println("5-Cikis");
            System.out.println("Seciminiz: ");
             secim = sc.nextInt();
-           if(secim>5){
+           if(secim>5 || secim<1){
                System.out.println("Gecerli bir sayi giriniz");
            }
            if(secim==1){
